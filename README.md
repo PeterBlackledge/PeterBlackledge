@@ -4,7 +4,8 @@ This repo is created to meet a beginning requirement of the [Learn to Cloud cour
 
 "**PeterBlackledge/PeterBlackledge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile." - that's interesting, I didn't know about this functionality in Github.
 
-I am retired, so not studying for career purposes, rather aiming to keep my brain working as long as possible.
+### What am I doing here?
+> I am retired, so not studying for career purposes, rather aiming to keep my brain working as long as possible.
 
 <!--
 Here are some ideas to get you started:
