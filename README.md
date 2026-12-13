@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-This repo is created to meet a beginning requirement of the Learn to Cloud course (https://learntocloud.guide/).
+This repo is created to meet a beginning requirement of the [Learn to Cloud course](https://learntocloud.guide/).
 
 "**PeterBlackledge/PeterBlackledge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile." - that's interesting, I didn't know about this functionality in Github.
 
